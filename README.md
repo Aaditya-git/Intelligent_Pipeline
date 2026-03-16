@@ -1,4 +1,4 @@
-# **Overview**
+# **Overview**  
 Pipeline-Genie is an intelligent data pipeline that processes CSV datasets, identifies their schema, and leverages LLaMA 2.0 to extract business insights. It allows users to choose relevant business needs and applies appropriate transformations using Apache Spark for efficient ETL. The final transformed dataset is stored and made available for download.
 
 ## **Tech Stack**
